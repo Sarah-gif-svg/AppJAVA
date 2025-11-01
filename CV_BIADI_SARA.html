@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - BIADI Sara</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+
+        .cv-container {
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            background: white;
+            display: grid;
+            grid-template-columns: 35% 65%;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+
+        /* Left Column - Sidebar */
+        .sidebar {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 30px;
+        }
+
+        .photo-container {
+            width: 150px;
+            height: 150px;
+            margin: 0 auto 20px;
+            border: 5px solid white;
+            border-radius: 50%;
+            overflow: hidden;
+            background: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .photo-placeholder {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #e0e0e0 0%, #f5f5f5 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            color: #666;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .name {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .name h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .name h2 {
+            font-size: 16px;
+            font-weight: 300;
+            opacity: 0.9;
+        }
+
+        .section {
+            margin-top: 30px;
+        }
+
+        .section-title {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-bottom: 2px solid rgba(255,255,255,0.3);
+            padding-bottom: 8px;
+        }
+
+        .contact-item {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: flex-start;
+            line-height: 1.6;
+        }
+
+        .contact-item::before {
+            content: "▸";
+            margin-right: 10px;
+            font-weight: bold;
+        }
+
+        .language-item {
+            margin-bottom: 10px;
+            font-size: 15px;
+        }
+
+        .language-item::before {
+            content: "●";
+            margin-right: 10px;
+            font-size: 20px;
+        }
+
+        .skills-list {
+            list-style: none;
+        }
+
+        .skills-list li {
+            margin-bottom: 12px;
+            line-height: 1.5;
+            font-size: 14px;
+        }
+
+        .skills-list li strong {
+            display: block;
+            margin-bottom: 5px;
+            font-size: 15px;
+        }
+
+        /* Right Column - Main Content */
+        .main-content {
+            padding: 40px 40px;
+            background: white;
+        }
+
+        .profile-section {
+            margin-bottom: 35px;
+        }
+
+        .profile-section .section-title {
+            color: #667eea;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+        }
+
+        .main-content .section {
+            margin-bottom: 35px;
+        }
+
+        .main-content .section-title {
+            color: #667eea;
+            font-size: 20px;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+        }
+
+        .profile-text {
+            text-align: justify;
+            line-height: 1.8;
+            color: #333;
+            font-size: 14px;
+        }
+
+        .education-item, .experience-item {
+            margin-bottom: 20px;
+            padding-left: 20px;
+            border-left: 3px solid #667eea;
+        }
+
+        .education-item h3, .experience-item h3 {
+            color: #333;
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+
+        .education-item h4 {
+            color: #667eea;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .education-item .year {
+            color: #666;
+            font-size: 13px;
+            font-style: italic;
+            margin-bottom: 8px;
+        }
+
+        .experience-item h3 {
+            color: #667eea;
+            font-size: 15px;
+            font-weight: 700;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .experience-item p {
+            color: #555;
+            line-height: 1.6;
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        @media print {
+            body {
+                padding: 0;
+                background: white;
+            }
+            .cv-container {
+                box-shadow: none;
+                max-width: 100%;
+            }
+        }
+
+        @page {
+            size: A4;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="cv-container">
+        <!-- Left Sidebar -->
+        <div class="sidebar">
+            <div class="photo-container">
+                <div class="photo-placeholder">
+                    Insérez votre photo ici
+                </div>
+            </div>
+
+            <div class="name">
+                <h1>BIADI SARA</h1>
+                <h2>Étudiante en Développement Informatique</h2>
+            </div>
+
+            <div class="section">
+                <div class="section-title">CONTACT</div>
+                <div class="contact-item">06 25 99 94 07</div>
+                <div class="contact-item">sarabiadi25@gmail.com</div>
+                <div class="contact-item">EL Jadida, Hay Sinaai</div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">LANGUES</div>
+                <div class="language-item">Français</div>
+                <div class="language-item">Anglais</div>
+                <div class="language-item">Arabe</div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">COMPÉTENCES TECHNIQUES</div>
+                <ul class="skills-list">
+                    <li>
+                        <strong>Langages</strong>
+                        Java, CSS, HTML, PHP, Dart, SQL
+                    </li>
+                    <li>
+                        <strong>Frameworks</strong>
+                        Flutter, Laravel, Swing, Firebase
+                    </li>
+                    <li>
+                        <strong>Outils</strong>
+                        Git, WAMP, Eclipse, Android Studio
+                    </li>
+                    <li>
+                        <strong>Soft Skills</strong>
+                        Autonomie, Rigueur, Esprit d'équipe
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Right Main Content -->
+        <div class="main-content">
+            <div class="profile-section">
+                <div class="section-title">PROFIL</div>
+                <p class="profile-text">
+                    Étudiante en développement informatique à la faculté, passionnée par la création d'applications web, mobiles et desktop. Je maîtrise plusieurs technologies comme Java, Flutter, Firebase et PHP, et j'ai réalisé des projets avec interfaces utilisateurs et bases de données. Curieuse, sérieuse et motivée, je cherche à développer mes compétences à travers un stage ou une première expérience professionnelle dans le domaine du développement logiciel.
+                </p>
+            </div>
+
+            <div class="section">
+                <div class="section-title">FORMATION</div>
+                
+                <div class="education-item">
+                    <h4>Université Chouaib Eddoukali</h4>
+                    <h3>Licence en Développement Informatique</h3>
+                    <div class="year">2024 - 2025</div>
+                </div>
+
+                <div class="education-item">
+                    <h4>Université Chouaib Eddoukali</h4>
+                    <h3>DEUG en SMI</h3>
+                    <div class="year">2023 - 2024</div>
+                </div>
+
+                <div class="education-item">
+                    <h3>Baccalauréat Science Math A</h3>
+                    <div class="year">2020 - 2021 | Mention Assez Bien</div>
+                </div>
+
+                <div class="education-item">
+                    <h3>Niveau Bac Science Math Informatique</h3>
+                    <div class="year">2019 - 2020</div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">EXPÉRIENCE PROFESSIONNELLE</div>
+                
+                <div class="experience-item">
+                    <h3>Application Mobile de Recommandation de Médecins</h3>
+                    <p>
+                        → Développement d'une application mobile intelligente permettant de recommander des médecins en fonction des symptômes des utilisateurs (Flutter & Firebase).
+                    </p>
+                </div>
+
+                <div class="experience-item">
+                    <h3>Application Desktop pour la Gestion de Produits Cosmétiques</h3>
+                    <p>
+                        → Réalisation d'une application Java Swing pour la gestion complète des produits cosmétiques : ajout, modification, suppression, affichage sous forme de tableau et statistiques.
+                    </p>
+                </div>
+
+                <div class="experience-item">
+                    <h3>Projet d'Architecture des Ordinateurs : Radar à Ultrasons</h3>
+                    <p>
+                        → Conception d'un mini-projet de radar à ultrasons (Arduino) dans le cadre du module Architecture des Ordinateurs, permettant la détection de distances avec affichage en temps réel.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
